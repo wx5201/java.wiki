@@ -1,1 +1,1 @@
-Welcome to the java wiki!
+https://github.com/wx5201/java.wiki.git
